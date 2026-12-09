@@ -1,0 +1,9 @@
+| Action | Owner | Deadline |
+|--------|-------|----------|
+| Prepare 3 matt brass prototypes | Thomas | In 9 days |
+| Prepare matt brass renders | Sofia | In 5 days |
+| Confirm the number of globes needed and inform Aiko | Alex (Project Manager) | In 6 days |
+| Prepare packaging with the new logo and get Helena's approval before printing | Sofia | Before the logo change in 12 days |
+| Send AUBE project status update (schedule, risks, proposal) | Alex (Project Manager) | Before the management committee in 3 days |
+| Arrange a call with Helena to discuss the project status and final quantities | Alex (Project Manager) | Within the next few days |
+| Coordinate the separate delivery of 300 additional lamps | Thomas | One week after the launch |
